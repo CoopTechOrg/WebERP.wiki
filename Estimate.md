@@ -1,4 +1,8 @@
-# OverView
-見積業務
+# Overview
+Estimate Service
 
-# Spacification
+# Specification
+
+## Definition of words
+- "estimate cost" is probably cost. "概算" in Japanese.
+- "quotation cost" is particular cost.
