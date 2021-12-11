@@ -9,4 +9,4 @@ About to login user.
 - "role" is column in database table is Roles
 
 #### When creating a user
-- The "role" is "administrator" If it is created via the login form, 
+- The "role" is "administrator" If it is created via the login form.
