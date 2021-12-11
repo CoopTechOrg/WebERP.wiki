@@ -1,7 +1,7 @@
-## OverView
+## Overview
 About to login user.
 
-## Spacification
+## Specification
 - I am not thinking about SNS logins.
 - The user has permission as "role" 
 
